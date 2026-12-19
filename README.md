@@ -1,4 +1,4 @@
-![Terminal showing Charles Rogers at Illinois Tech next to a cartoon monkey coding at a laptop](./profile-header.png)
+![Charles Rogers, Computer Science at Illinois Tech, alongside an ASCII monkey coding under drifting clouds](./profile-banner.gif)
 
 I’m a computer science student at Illinois Tech. I like to create little projects and have also experimented in GoDot.
 
@@ -29,7 +29,3 @@ I’m a computer science student at Illinois Tech. I like to create little proje
     </tr>
   </tbody>
 </table>
-
-<p align="center">
-  <img src="./monkey-clouds.gif" width="600" alt="ASCII monkey coding under drifting clouds and blowing bubbles">
-</p>
