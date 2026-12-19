@@ -29,3 +29,7 @@ I’m a computer science student at Illinois Tech. I like to create little proje
     </tr>
   </tbody>
 </table>
+
+<p align="center">
+  <img src="./monkey-clouds.gif" width="600" alt="ASCII monkey coding under drifting clouds and blowing bubbles">
+</p>
