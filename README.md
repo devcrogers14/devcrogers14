@@ -2,7 +2,7 @@
 
 I’m a computer science student at Illinois Tech. I build full-stack web tools, cross-platform apps, and games in Godot and WebGL.
 
-[![LinkedIn](https://img.shields.io/badge/in-LinkedIn-363C43?style=for-the-badge&labelColor=181C20)](https://www.linkedin.com/in/crogers14)
+[![LinkedIn](https://img.shields.io/badge/in-LinkedIn-363C43?style=for-the-badge&labelColor=181C20)](https://www.linkedin.com/in/crogers14) [![Portfolio](https://img.shields.io/badge/Portfolio-devcrogers14.github.io-363C43?style=for-the-badge&labelColor=181C20)](https://devcrogers14.github.io)
 
 ## Projects
 
